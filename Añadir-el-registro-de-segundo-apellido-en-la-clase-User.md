@@ -1,1 +1,1 @@
-En la clase User. Añadir un nuevo string para que admita el segundo apellido, controlando que la primera letra sea mayúscula y el resto minúsculas. Añadir el método get correspondiente
+En la clase User. Añadir un nuevo string para que admita el segundo apellido, controlando que la primera letra sea mayúscula y el resto minúsculas. Añadir el método get correspondiente y modificar 'fullName()'
