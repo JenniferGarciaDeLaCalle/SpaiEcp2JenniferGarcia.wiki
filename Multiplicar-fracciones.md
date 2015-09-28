@@ -1,0 +1,1 @@
+Clase Fraction. Añadir un nuevo método que multiplique dos fracciones
