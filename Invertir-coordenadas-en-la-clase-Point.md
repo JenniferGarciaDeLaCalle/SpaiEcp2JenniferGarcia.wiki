@@ -1,1 +1,1 @@
-Clase Point. Crear un nuevo método, que invierta el orden de las coordenadas
+Clase Point. Crear un nuevo método 'invertir()', que invierta el orden de las coordenadas
