@@ -1,0 +1,1 @@
+Clase DecimalCollection. Método que devuelve el decimal más pequeño de una lista
