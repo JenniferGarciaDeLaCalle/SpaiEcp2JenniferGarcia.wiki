@@ -1,1 +1,1 @@
-Clase Fraction. Método que obtiene cual es la mayor de dos fracciones
+Clase Fraction. Método 'mayor(new Fraction(X, X)' que obtiene cual es la mayor de dos fracciones, entre la inicial y la que se le pasa por parametros.
