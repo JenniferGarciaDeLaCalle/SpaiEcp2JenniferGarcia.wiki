@@ -1,1 +1,1 @@
-Clase Point. Añadir un nuevo método que calcule el punto medio, entre la coordenada evaluada y la coordenada (0,0)
+Clase Point. Añadir un nuevo método 'medio()' que calcule el punto medio, entre la coordenada evaluada y la coordenada (0,0)
