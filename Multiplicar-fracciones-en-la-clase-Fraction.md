@@ -1,1 +1,1 @@
-Clase Fraction. Añadir un nuevo método 'multiplicar(new Fraction(X, X)' que multiplique dos fracciones
+Clase Fraction. Añadir un nuevo método 'multiplicar(new Fraction(X, X)' que multiplique dos fracciones, entre la inicial y la que se le pasa por parámetros.
