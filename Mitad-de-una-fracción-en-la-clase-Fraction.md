@@ -1,1 +1,1 @@
-Clase Fraction. Método que divide una fracción entre dos.
+Clase Fraction. Método 'mitad()' que divide una fracción entre dos, no la simplifica
