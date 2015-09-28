@@ -1,0 +1,1 @@
+Clase User. Controlar que si se introduce un nombre compuesto ambos nombres empiezan por mayúsculas y el resto son minúsculas.
