@@ -1,0 +1,1 @@
+Clase Point. Añadir un nuevo método que calcule el punto medio, entre la coordenada evaluada y la cooredenada (0,0)
