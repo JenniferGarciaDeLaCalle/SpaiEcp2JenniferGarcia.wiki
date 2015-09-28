@@ -1,0 +1,1 @@
+Clase Fraction. Método que divide una fracción entre dos.
