@@ -1,1 +1,1 @@
-Clase Fraction. Añadir un nuevo método que devuelva cual es la mayor de dos fracciones
+Clase Fraction. Método que obtiene cual es la mayor de dos fracciones
