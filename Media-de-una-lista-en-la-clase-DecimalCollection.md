@@ -1,0 +1,1 @@
+Clase DecimalCollection. Método que devuelve el valor medio de una lista
