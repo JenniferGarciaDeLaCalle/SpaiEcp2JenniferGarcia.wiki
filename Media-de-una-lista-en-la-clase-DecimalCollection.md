@@ -1,1 +1,1 @@
-Clase DecimalCollection. Método que devuelve el valor medio de una lista
+Clase DecimalCollection. Crear un nuevo método 'mediaLista()' que obtenga el valor medio de una lista
