@@ -1,1 +1,1 @@
-Clase DecimalCollection. Método que devuelve el decimal más pequeño de una lista
+Clase DecimalCollection. Crear un nuevo método 'decimalMenor()' que calcule el decimal más pequeño de una lista
